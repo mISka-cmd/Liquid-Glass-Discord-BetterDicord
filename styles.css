@@ -1,0 +1,25 @@
+:root {
+    /* === НАСТРОЙКИ LIQUID GLASS (меняй под себя) === */
+    --blur-strength: 12px;
+    --brightness-level: 1.05;
+    --glass-shadow: 
+        inset 1px 1px 6px hsla(0, 0%, 100%, 0.35),
+        inset -1px -1px 8px hsla(0, 0%, 0%, 0.15),
+        0 8px 20px hsla(0, 0%, 0%, 0.2),
+        0 0 30px hsla(0, 0%, 100%, 0.08);
+}
+
+/* Основной фон приложения — полностью прозрачный */
+.app__160d8,
+.appMount__51fd7,
+.bg__960e4 {
+    background-color: transparent !important;
+}
+
+/* Убираем лишние тени */
+.theme-dark .themed__9293f,
+.custom-theme-background .theme-dark {
+    background: transparent !important;
+    backdrop-filter: blur(var(--blur-strength)) brightness(var(--brightness-level)) !important;
+    -webkit-backdrop-filter: blur(var(--blur-strength)) brightness(var(--brightness-level)) !important;
+}
